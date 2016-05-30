@@ -2,7 +2,7 @@
 
 https://atom.io/  
 Customizing Atom for Go: http://marcio.io/2015/07/supercharging-atom-editor-for-go-development/
-Emacs keybinding: https://atom.io/packages/atomic-emacs
+Emacs keybindings: https://atom.io/packages/atomic-emacs
 
 ##Emacs
 
